@@ -43,11 +43,6 @@ const LoginForm = ({role,title, subtitle}) => {
           </div>
           <div>
             <label  className="block text-sm font-medium text-zinc-700 mb-2">
-              Email address</label>
-              <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required placeholder="you@example.com" />
-          </div>
-          <div>
-            <label  className="block text-sm font-medium text-zinc-700 mb-2">
               Password</label>
               <div className="relative">
               <input type={showPassword ? 'text': 'password'} value={password} onChange={(e) => setPassword(e.target.value)} required placeholder="••••••••" className="pr-11"/>
@@ -57,7 +52,7 @@ const LoginForm = ({role,title, subtitle}) => {
               </button>
               </div>
           </div>
-          <button type="submit"  disabled={loading} className=" w-full py-3 bg-linear-to-r from-indigo-600 to-indigo-500 text-white rounded-md text-sm font-semibold hover:from-indigo-700 hover:to-indigo-600 disabled:opacity-50 transition-all duration-200 shadow-lg shadow-indigo-500/25 active:scale-[0.98]flex items-center justify-center">
+          <button type="submit"  disabled={loading} className =" w-full py-3 bg-linear-to-r from-indigo-600 to-indigo-500 text-white rounded-md text-sm font-semibold hover:from-indigo-700 hover:to-indigo-600 disabled:opacity-50 transition-all duration-200 shadow-lg shadow-indigo-500/25 active:scale-[0.98] flex items-center justify-center">
           {loading && <Loader2Icon className="animate-spin h-4 w-4 mr-2 "/>}
           Sign in</button>
 
